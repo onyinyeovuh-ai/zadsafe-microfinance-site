@@ -1,0 +1,817 @@
+Prompts (Vibe Engineering)
+
+Your lecturer requested "Display every prompt used per section." We can include prompts such as:
+
+Prompt 1 – Header
+
+Design a professional sticky navigation bar for a microfinance institution named ZADSAFE. Include a modern shield logo, dropdown navigation menus, login and apply buttons, and make the navigation fully responsive with a mobile hamburger menu. Use green, gold, white and blue as the primary colors.
+
+Prompt 2 – Hero
+
+Design a fintech-inspired hero section with a compelling headline promoting secure loans and smart savings. Split the hero into two columns: promotional text on the left and a high-quality banking illustration on the right. Include Apply Now and Open Account buttons.
+
+Prompt 3 – Services
+
+Create responsive service cards showcasing Personal Loans, Business Loans, Agricultural Loans, Savings Accounts, Fixed Deposits, Mobile Banking and Money Transfers. Include icons, hover animations, shadows and CTA buttons.
+
+Prompt 4 – Testimonials
+
+Design customer testimonial cards with profile images, ratings and review text using a modern fintech layout.
+
+Prompt 5 – Contact
+
+Build a professional contact page with a contact form, office location, embedded map placeholder, phone numbers, WhatsApp, email addresses and social media links.
+
+My suggestion
+
+This project is much larger than the previous ones we created. It will likely produce around 2,500–3,500 lines of HTML and CSS if we build it properly with comments, responsiveness, animations, and all eight pages.
+
+Rather than rushing it into one huge response, I recommend building it page by page while keeping a consistent design system. That way, every page matches perfectly, the code is easier to understand, and it will be suitable for submission.
+
+We'll proceed in this order:
+
+Design system (logo, colors, typography, shared style.css)
+Home page (index.html) with sticky header, hero, services, CTA, and footer
+About page
+Services page
+Loans page
+Savings page
+Testimonials page
+Contact page
+Apply page
+
+This approach will result in a polished, professional website that looks like a genuine microfinance platform and meets the assignment requirements.
+
+
+
+
+We'll build one page at a time, but every page will be fully functional and reuse the same shared components.
+
+Phase 1 (Today)
+
+We'll build:
+
+✅ Professional folder structure
+✅ Modern ZADSAFE logo
+✅ Shared style.css
+✅ Shared script.js
+✅ Sticky responsive header
+✅ Dropdown navigation
+✅ Mobile hamburger menu
+✅ Hero section
+✅ Call-to-action buttons
+✅ Footer
+✅ Prompt documentation for this page
+
+After that, we'll move on to the About, Services, Loans, Savings, and the rest.
+
+Step 1 — Folder Structure
+
+Create this in VS Code.
+
+ZADSAFE/
+│
+├── index.html
+├── about.html
+├── services.html
+├── loans.html
+├── savings.html
+├── testimonials.html
+├── contact.html
+├── apply.html
+│
+├── css/
+│      style.css
+│
+├── js/
+│      script.js
+│
+├── images/
+│      logo.svg
+│      hero.jpg
+│
+└── prompts/
+       prompts.md
+Step 2 — The Logo
+
+Instead of a plain text logo, we'll create something that feels like a fintech brand:
+
+🛡️ ZADSAFE
+
+Shield = security
+Upward arrow = financial growth
+Green = wealth
+Blue = trust
+Gold = prosperity
+
+I can even generate a professional SVG logo for you later.
+
+Step 3 — Home Page
+
+The homepage will contain:
+
+HEADER
+│
+├── Logo
+├── Navigation
+│      Home
+│      About ▼
+│      Services ▼
+│      Loans ▼
+│      Savings ▼
+│      Contact ▼
+├── Login
+└── Apply Now
+
+↓
+
+HERO
+
+↓
+
+FEATURED SERVICES
+
+↓
+
+WHY CHOOSE US
+
+↓
+
+LOAN PRODUCTS
+
+↓
+
+SAVINGS PLANS
+
+↓
+
+STATISTICS
+
+↓
+
+CUSTOMER TESTIMONIALS
+
+↓
+
+NEWSLETTER
+
+↓
+
+FOOTER
+Design Theme
+
+Unlike many student projects, we're going for a premium fintech feel.
+
+Primary Colors
+
+🟢 Emerald Green
+
+🔵 Royal Blue
+
+🟡 Gold
+
+⚪ White
+
+🩶 Light Gray
+
+These colors communicate trust, growth, and professionalism.
+
+Animations
+
+We'll include:
+
+Hover lift on cards
+Button ripple/hover
+Smooth scrolling
+Fade-in sections
+Floating hero illustration
+Animated underline on navigation
+Card shadows
+Responsive dropdowns
+Mobile Features
+Hamburger menu
+Dropdown navigation
+Responsive cards
+Flexible hero layout
+Touch-friendly buttons
+Code Quality
+
+Every file will include comments like this:
+
+<!-- ==========================================
+     ZADSAFE MICROFINANCE
+     HOME PAGE
+     HEADER SECTION
+========================================== -->
+
+and
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+so your lecturer can clearly follow the structure.
+
+Prompt Documentation
+
+We'll also create a prompts.md file documenting prompts such as:
+
+Prompt 1:
+Design a premium sticky navigation bar for a modern microfinance website named ZADSAFE. Include a logo, dropdown navigation, login button, apply button, and responsive mobile menu using HTML, CSS, and JavaScript.
+One suggestion that will make your project stand out
+
+Instead of using only static sections, we'll make ZADSAFE look like a real banking platform by adding:
+
+Loan calculator
+Savings plans comparison
+Animated statistics
+Customer testimonials
+FAQ accordion
+Contact form
+"Apply for a Loan" workflow
+Consistent branding across all pages
+
+That will make it feel much closer to a production-quality microfinance website rather than just a classroom assignment.
+
+We'll start with index.html (Home Page) first. It will be around 500–700 lines of well-commented HTML, supported by a shared style.css (around 800–1000 lines) and a small script.js for the mobile menu and interactions.
+
+That gives us a solid foundation that every other page can reuse, keeping the whole site clean and professional.
+
+
+Prompt 1
+
+Design a professional sticky header for a modern microfinance website called ZADSAFE. Include a logo, responsive navigation menu with dropdowns, Login and Apply Now buttons, and a mobile hamburger menu. Use HTML5, CSS3 and JavaScript. The design should resemble a premium fintech website.
+
+
+Prompt 3 – Hero Section
+
+Save this in your prompts/prompts.md file.
+
+Prompt 3
+
+Design a modern fintech hero section for ZADSAFE Microfinance. The hero should span the full width of the page and approximately 80vh in height. Split the hero into two columns. The left column should contain a compelling headline, supporting text, trust badges, and two call-to-action buttons ("Apply for a Loan" and "Open an Account"). The right column should display a professional banking illustration with floating finance-themed cards. Use HTML5, CSS3, and responsive design with subtle animations, gradients, and soft shadows.
+🏦 Hero Design
+
+We'll build something like this:
+
+------------------------------------------------------------
+
+            ZADSAFE MICROFINANCE
+
+  Secure Banking Made Simple.
+
+  Get Loans in Minutes
+  Save Smarter
+  Grow Your Business
+
+ [Apply Now]   [Open Account]
+
+ ✔ CBN Registered
+ ✔ 50,000+ Customers
+ ✔ Fast Approval
+
+                    ( Illustration )
+
+                💳
+
+        📈               💰
+
+             📱
+
+------------------------------------------------------------
+
+PART 4 – Why Choose ZADSAFE
+
+This is one of the most important sections on any fintech homepage.
+
+When visitors land on the homepage, they'll naturally ask:
+
+"Why should I bank with ZADSAFE instead of another microfinance company?"
+
+This section answers that question.
+
+Prompt 4
+
+Add this to your prompts/prompts.md file.
+
+Prompt 4
+
+Design a professional "Why Choose ZADSAFE" section for a modern microfinance website. Create responsive feature cards with premium icons, hover animations, shadows, and gradients. Each card should explain one major benefit of banking with ZADSAFE. Use HTML5 and CSS3. The design should resemble a premium fintech landing page.
+What we'll build
+WHY CHOOSE ZADSAFE
+
+--------------------------------------------
+
+🛡️ Secure Banking
+
+⚡ Instant Loans
+
+📱 Mobile Banking
+
+📈 Grow Your Savings
+
+🤝 Trusted Support
+
+🌍 Nationwide Access
+
+--------------------------------------------
+
+Each card will animate when hovered.
+
+
+Part 5 Preview (My Favorite!)
+
+Next, we'll build the "Our Financial Services" section.
+
+Instead of plain cards, we'll create premium fintech cards with:
+
+Beautiful illustrations/icons
+Short descriptions
+"Learn More" buttons
+Hover animations
+Subtle gradients
+Service categories like Personal Loans, Business Loans, Savings, Fixed Deposits, Money Transfers, and Bill Payments
+
+This section will really make ZADSAFE feel like a complete financial platform.
+
+------------------------------------------------------
+
+          OUR FINANCIAL SERVICES
+
+      Helping You Achieve Financial Freedom
+
+ -----------------------------------------------------
+
+    💰                     🏦
+
+ Personal Loan        Business Loan
+
+ ₦50,000 - ₦5M       Flexible Financing
+
+ ✔ Low Interest      ✔ SME Support
+
+ Learn More →
+
+------------------------------------------------------
+
+    💳                    📈
+
+ Savings Account      Fixed Deposit
+
+ Daily Savings       High Returns
+
+ Learn More →
+
+------------------------------------------------------
+the Prompt 5
+
+Design a premium "Our Financial Services" section for a modern microfinance website called ZADSAFE. Display responsive service cards with fintech-style icons, feature highlights, gradients, hover animations, shadows, and call-to-action buttons. The section should showcase loans, savings, investments, transfers, and digital banking. Use HTML5 and CSS3.
+
+PART 6 (This will really elevate the homepage)
+
+Next, we'll build a "Featured Loan & Savings Products" section with modern product cards showing:
+
+Loan amount ranges
+Interest rates
+Repayment periods
+Savings plans
+Progress indicators
+Attractive badges like "Most Popular" and "Recommended"
+
+It will look much closer to a real fintech product catalog and give visitors a clear view of ZADSAFE's offerings.
+
+
+PART 6
+Featured Loan & Savings Products
+
+This is where visitors compare products.
+
+Instead of ordinary cards...
+
+Let's make something like this.
+
+---------------------------------------------------------
+
+           OUR FINANCIAL PRODUCTS
+
+Choose the Right Product For You
+
+────────────────────────────────────────────
+
+⭐ MOST POPULAR
+
+PERSONAL LOAN
+
+₦50,000 - ₦5,000,000
+
+Interest Rate
+
+9%
+
+Repayment
+
+6 - 24 Months
+
+✔ Fast Approval
+
+✔ No Hidden Charges
+
+✔ Flexible Terms
+
+[ Apply Now ]
+
+---------------------------------------------------------
+
+RECOMMENDED
+
+BUSINESS LOAN
+
+₦500,000 - ₦20 Million
+
+...
+
+Looks much more like a fintech website.
+
+Prompt 6
+
+Design a premium Featured Loan and Savings Products section for a Nigerian microfinance website called ZADSAFE. Create responsive product cards displaying loan amounts, interest rates, repayment duration, benefits, badges such as "Most Popular" or "Recommended", and Apply buttons. Include hover effects, gradients, shadows, and modern fintech styling using HTML5 and CSS3.
+
+
+/* statistics css */
+
+PART 7
+Animated Statistics Dashboard
+
+This is a trust-building section.
+
+When visitors see numbers like:
+
+₦15 Billion Loans Disbursed
+80,000 Happy Customers
+98% Customer Satisfaction
+
+they immediately feel more confident about the business.
+
+Prompt 7
+
+Save this inside your prompts/prompts.md.
+
+Prompt 7
+
+Design a modern statistics section for ZADSAFE Microfinance. Display animated statistic cards showing customer count, loans disbursed, branches, savings accounts, and customer satisfaction. Use colorful fintech icons, gradients, shadows, and hover effects. Make the layout fully responsive using HTML5 and CSS3.
+
+
+PART 8
+How It Works
+
+Every banking website explains the customer journey.
+
+We'll create something like this.
+
+STEP 1
+
+Create Account
+
+↓
+
+STEP 2
+
+Verify Identity
+
+↓
+
+STEP 3
+
+Apply for Loan
+
+↓
+
+STEP 4
+
+Receive Money
+
+Each step will have:
+
+✔ Beautiful circle icon
+
+✔ Connecting line
+
+✔ Hover animation
+
+✔ Nice shadows
+
+Prompt 8
+Design a premium "How It Works" timeline section for a modern Nigerian microfinance website. Display four connected steps with icons, numbers, and descriptions explaining how customers can open an account or apply for a loan. Use HTML5 and CSS3 with hover animations and responsive design.
+🏆 Here's something I want to do differently
+
+This is my proposal.
+
+Instead of finishing with only 8 pages, let's build a website that you can proudly show during internships or job interviews.
+
+We'll include:
+
+✨ Animated Counters (JavaScript)
+
+Instead of:
+
+50,000+
+
+the number will animate:
+
+10...
+
+250...
+
+5000...
+
+15000...
+
+50000
+
+That single interaction makes the website feel much more dynamic.
+
+✨ Scroll Reveal Animations
+
+Sections will gently fade and slide into view as users scroll, creating a smoother browsing experience.
+
+✨ Scroll-to-Top Button
+
+A floating button at the bottom-right corner that appears after scrolling and takes the user back to the top with a smooth animation.
+
+✨ Dark/Light Theme Toggle
+
+A simple theme switcher in the header. It's a great way to demonstrate CSS variables and JavaScript working together.
+
+✨ Interactive Loan Calculator
+
+Users can:
+
+Enter the loan amount
+Choose a repayment period
+Instantly see an estimated monthly repayment
+
+This is a realistic fintech feature and will make your project stand out.
+
+📌 What we'll build next
+
+I recommend this order:
+
+✅ How It Works (timeline)
+⭐ Interactive Loan Calculator (JavaScript)
+⭐ Customer Testimonials Carousel
+⭐ FAQ Accordion
+⭐ Download the ZADSAFE App section
+⭐ Newsletter Subscription
+⭐ Sticky Footer
+⭐ Build the remaining pages (About, Services, Loans, Savings, Contact, Apply)
+
+By the time we finish, ZADSAFE will feel like a complete, modern microfinance platform—not just an assignment, but something you're proud to include in your portfolio. I think you're doing a fantastic job, and I'm excited to keep building it with you.
+
+PART 8 – How It Works
+
+Every good fintech website explains how customers use its services. This section helps build confidence by showing a simple process.
+
+Prompt 8
+
+Save this in prompts/prompts.md
+
+Prompt 8
+
+Design a professional "How It Works" section for a modern microfinance website called ZADSAFE. Display four connected steps with circular icons, step numbers, titles, descriptions, subtle gradients, hover effects, and responsive layouts. Use only HTML5 and CSS3.
+
+PART 9 — Customer Testimonials
+Why is this section important?
+
+Imagine you've never heard of ZADSAFE.
+
+Would you trust it immediately?
+
+Probably not.
+
+That's why almost every bank and fintech company (like FairMoney, Kuda, Moniepoint, and PalmPay) includes customer testimonials. They provide social proof and help build confidence.
+
+Prompt 9
+
+Add this to your prompts/prompts.md file.
+
+Prompt 9
+
+Design a premium Customer Testimonials section for a modern Nigerian microfinance website called ZADSAFE. Display three responsive testimonial cards with customer photos, names, occupations, five-star ratings, a quotation icon, and positive reviews. Use HTML5 and CSS3 only. Add attractive shadows, hover effects, rounded corners, and responsive layouts. The design should match a premium fintech website.
+
+in the image folder put all these images and remove from here when done.
+images/
+
+customer1.jpg
+customer2.jpg
+customer3.jpg
+
+Use professional demo portraits (business attire or casual professional) so the section feels authentic and polished.
+
+
+Prompt 10
+
+Save inside prompts.md
+
+Prompt 10
+
+Design a professional "Trusted Partners" section for a fintech website called ZADSAFE. Display six partner cards containing company logos, company names, and short partnership descriptions. Include hover animations, responsive layouts, subtle gradients, rounded corners, and shadows using only HTML5 and CSS3.
+
+
+PART 11
+Download the ZADSAFE Mobile App
+
+Every fintech today encourages customers to use its mobile app. This section is not only useful but also adds a modern touch to the homepage.
+
+Prompt 11
+
+Save this inside your prompts/prompts.md.
+
+Prompt 11
+
+Design a premium "Download Our Mobile App" section for ZADSAFE Microfinance. Split the section into two responsive columns. One column should contain a phone mockup illustration, while the other contains a heading, descriptive text, feature list, and download buttons for the Apple App Store and Google Play Store. Use only HTML5 and CSS3 with modern gradients, hover effects, and responsive layouts.
+
+
+🚀 PART 12
+Frequently Asked Questions (FAQ)
+
+This is one of my favourite sections because we'll use pure HTML5.
+Prompt 12
+
+Save this inside prompts/prompts.md
+
+Prompt 12
+
+Design a professional Frequently Asked Questions (FAQ) section for ZADSAFE Microfinance using only HTML5 and CSS3. Use the HTML5 <details> and <summary> elements to create an accordion-style FAQ. Include modern card styling, hover effects, shadows, rounded corners, and responsive layouts.
+
+
+PART 13
+Newsletter
+
+This section makes the website feel complete.
+
+Prompt 13
+Design a premium newsletter section for ZADSAFE Microfinance. Create a full-width section with a gradient background, engaging heading, supporting text, an email input field, and a Subscribe button. Use HTML5 and CSS3 only. Include hover effects, rounded corners, shadows, and responsive design.
+
+
+PART 14
+Final Call To Action
+
+This is the section just before the footer.
+
+It gives visitors one last reason to engage.
+
+PART 15
+Premium Sticky Footer
+Prompt 15
+
+Save this in prompts/prompts.md
+
+Prompt 15
+
+Design a premium sticky footer for a modern Nigerian microfinance website called ZADSAFE using only HTML5 and CSS3.
+
+The footer should include:
+
+• Company logo
+• Company description
+• Quick Links
+• Financial Services
+• Contact Information
+• Business Hours
+• Social Media Icons
+• Copyright
+• Back To Top button
+• Responsive layout
+• Hover animations
+• Beautiful gradients
+• Soft shadows
+• Professional fintech styling
+
+Use only HTML5 and CSS3.
+
+
+
+Page 2
+ABOUT US
+PART 1 — About Hero Section
+
+
+PART 2
+Who We Are
+
+PART 3 – Mission & Vision
+Prompt 17
+
+Add this to your prompts/prompts.md file.
+
+Prompt 17
+
+Design a modern Mission and Vision section for the About Us page of ZADSAFE Microfinance using HTML5 and CSS3. Display two premium cards side by side with circular icons, headings, descriptive text, gradient accents, rounded corners, hover effects, and responsive layouts. Maintain the same branding and design language used throughout the website.
+
+
+PART 4 – Core Values
+Prompt 18
+
+Create a responsive Core Values section for the About page of ZADSAFE Microfinance using HTML5 and CSS3. Display six value cards with icons, headings, short descriptions, hover effects, gradients, and shadows. Use modern fintech styling.
+
+
+PART 5 – Meet Our Leadership Team
+🎯 Prompt 19
+
+Add this to your prompts/prompts.md file.
+
+Prompt 19
+
+Design a premium Leadership Team section for the About Us page of ZADSAFE Microfinance using HTML5 and CSS3.
+
+Display four executive profile cards with:
+
+• Professional profile photo
+• Name
+• Position
+• Short biography
+• LinkedIn icon
+• Email icon
+• Beautiful hover animations
+• Rounded profile images
+• Soft shadows
+• Responsive design
+
+Maintain the same modern fintech branding used throughout the website.
+
+
+PART 6 — Company Achievements Timeline
+👨🏽‍💻 Senior Developer Tip
+
+A timeline is better than a plain list because it tells a story.
+
+Instead of saying:
+
+Founded in 2020
+Won an award
+Reached customers
+
+we visually show the company's journey.
+
+That creates trust.
+
+📌 Prompt 20
+
+Save this inside prompts/prompts.md
+
+Prompt 20
+
+Design a professional company achievements timeline for the About Us page of ZADSAFE Microfinance using HTML5 and CSS3.
+
+Create a vertical timeline containing milestone cards.
+
+Each milestone should include:
+
+• Year
+• Icon
+• Achievement title
+• Description
+
+Include subtle animations, shadows, modern colors, and responsive layouts while maintaining the fintech branding used throughout the website.
+
+
+Prompt 21
+
+Design a modern "Why Choose ZADSAFE" section for the About Us page using HTML5 and CSS3.
+
+Display six feature cards in a responsive grid.
+
+Each card should include:
+
+• A Font Awesome icon
+• Feature title
+• Short description
+• Rounded corners
+• Soft box shadows
+• Gradient hover effects
+• Smooth transitions
+
+Maintain the same branding, spacing, colors and typography used throughout the ZADSAFE website.
+
+
+PART 8 – Call To Action (CTA)
+
+Every great company page ends by encouraging visitors to take the next step.
+
+This CTA will invite users to open an account, apply for a loan, or contact the company.
+
+📌 Prompt 22
+Prompt 22
+
+Create a full-width Call-To-Action section for the About page of ZADSAFE Microfinance.
+
+Include:
+
+• Large heading
+• Supporting text
+• Two call-to-action buttons
+• Attractive fintech gradient background
+• Responsive layout
+• Hover animations
+
+Use HTML5 and CSS3.

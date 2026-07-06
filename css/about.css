@@ -1,0 +1,1006 @@
+
+/*==========================================================
+ABOUT HERO
+==========================================================*/
+
+.about-hero{
+
+padding:130px 0 90px;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#0F172A,
+
+#16A34A
+
+);
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* Decorative circles */
+
+.about-hero::before{
+
+content:"";
+
+position:absolute;
+
+width:280px;
+
+height:280px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.08);
+
+top:-80px;
+
+right:-80px;
+
+}
+
+.about-hero::after{
+
+content:"";
+
+position:absolute;
+
+width:180px;
+
+height:180px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.06);
+
+bottom:-60px;
+
+left:-60px;
+
+}
+
+.about-hero-content{
+
+position:relative;
+
+z-index:2;
+
+max-width:700px;
+
+}
+
+.about-hero h1{
+
+font-size:3.5rem;
+
+margin-bottom:20px;
+
+}
+
+.about-hero h1 span{
+
+color:#FBBF24;
+
+}
+
+.about-hero p{
+
+font-size:1.15rem;
+
+line-height:1.9;
+
+margin-bottom:35px;
+
+color:#E5E7EB;
+
+}
+
+.breadcrumb{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:15px;
+
+}
+
+.breadcrumb a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.breadcrumb a:hover{
+
+color:#FBBF24;
+
+}
+
+.breadcrumb span{
+
+color:#FBBF24;
+
+font-weight:600;
+
+}
+
+
+/*==========================================================
+WHO WE ARE
+==========================================================*/
+
+.about-company{
+
+padding:100px 0;
+
+background:#F8FAFC;
+
+}
+
+.about-grid{
+
+display:grid;
+
+grid-template-columns:
+
+1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.about-image img{
+
+width:100%;
+
+border-radius:25px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+transition:.5s;
+
+}
+
+.about-image img:hover{
+
+transform:scale(1.03);
+
+}
+
+.about-content span{
+
+display:inline-block;
+
+background:#DCFCE7;
+
+padding:8px 20px;
+
+border-radius:30px;
+
+color:#16A34A;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.about-content h2{
+
+font-size:2.5rem;
+
+margin-bottom:25px;
+
+color:#0F172A;
+
+}
+
+.about-content p{
+
+margin-bottom:22px;
+
+line-height:1.9;
+
+color:#64748B;
+
+}
+
+.about-content a{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#16A34A,
+
+#2563EB
+
+);
+
+color:white;
+
+border-radius:50px;
+
+margin-top:20px;
+
+transition:.4s;
+
+text-decoration:none;
+
+}
+
+.about-content a:hover{
+
+transform:translateY(-5px);
+
+}
+
+/*mobile responive*/
+
+@media(max-width:992px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-content{
+
+text-align:center;
+
+}
+
+}
+
+
+/*==========================================================
+MISSION & VISION
+==========================================================*/
+
+.mission-vision{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.mission-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:40px;
+
+    margin-top:60px;
+
+}
+
+.mission-card{
+
+    background:#F8FAFC;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    border-top:5px solid #16A34A;
+
+}
+
+.mission-card:hover{
+
+    transform:translateY(-10px);
+
+    background:linear-gradient(135deg,#ffffff,#ECFDF5);
+
+}
+
+.mission-icon{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#16A34A,#2563EB);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 25px;
+
+}
+
+.mission-icon i{
+
+    color:white;
+
+    font-size:36px;
+
+}
+
+.mission-card h3{
+
+    margin-bottom:20px;
+
+    color:#0F172A;
+
+}
+
+.mission-card p{
+
+    color:#64748B;
+
+    line-height:1.9;
+
+}
+
+
+/*==========================================================
+CORE VALUES
+==========================================================*/
+
+.core-values{
+
+    padding:100px 0;
+
+    background:#F8FAFC;
+
+}
+
+.values-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.value-card{
+
+    background:white;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.value-card:hover{
+
+    transform:translateY(-10px);
+
+    background:linear-gradient(135deg,#ffffff,#ECFDF5);
+
+}
+
+.value-card i{
+
+    font-size:45px;
+
+    color:#16A34A;
+
+    margin-bottom:20px;
+
+}
+
+.value-card h3{
+
+    margin-bottom:15px;
+
+    color:#0F172A;
+
+}
+
+.value-card p{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+.value-card:hover i,
+.mission-card:hover .mission-icon{
+
+    transform:scale(1.1) rotate(8deg);
+
+    transition:transform .3s ease;
+
+}
+
+/*==========================================================
+LEADERSHIP TEAM
+==========================================================*/
+
+.leadership{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.team-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:35px;
+
+    margin-top:60px;
+
+}
+
+.team-card{
+
+    background:#F8FAFC;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.team-card:hover{
+
+    transform:translateY(-10px);
+
+    background:linear-gradient(135deg,#ffffff,#ECFDF5);
+
+}
+
+.team-card img{
+
+    width:150px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #16A34A;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+
+}
+
+.team-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.team-card h3{
+
+    color:#0F172A;
+
+    margin-bottom:10px;
+
+}
+
+.team-card h4{
+
+    color:#16A34A;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+
+}
+
+.team-card p{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.team-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
+
+.team-social a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#16A34A;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.team-social a:hover{
+
+    background:#2563EB;
+
+    transform:translateY(-5px);
+
+}
+
+.team-badge{
+
+    display:inline-block;
+    padding:6px 16px;
+    background:#DCFCE7;
+    color:#16A34A;
+    border-radius:25px;
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+}
+
+/*==========================================================
+COMPANY TIMELINE
+==========================================================*/
+
+.timeline-section{
+
+padding:100px 0;
+
+background:#F8FAFC;
+
+}
+
+.timeline{
+
+position:relative;
+
+max-width:900px;
+
+margin:60px auto 0;
+
+}
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+left:40px;
+
+top:0;
+
+width:4px;
+
+height:100%;
+
+background:#16A34A;
+
+}
+
+.timeline-item{
+
+display:flex;
+
+gap:30px;
+
+margin-bottom:60px;
+
+position:relative;
+
+}
+
+.timeline-icon{
+
+width:80px;
+
+height:80px;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,#16A34A,#2563EB);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:30px;
+
+flex-shrink:0;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+z-index:2;
+
+}
+
+.timeline-content{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+transition:.4s;
+
+flex:1;
+
+}
+
+.timeline-content:hover{
+
+transform:translateY(-8px);
+
+}
+
+.year{
+
+display:inline-block;
+
+background:#DCFCE7;
+
+padding:8px 18px;
+
+border-radius:30px;
+
+color:#16A34A;
+
+font-weight:600;
+
+margin-bottom:18px;
+
+}
+
+.timeline-content h3{
+
+margin-bottom:15px;
+
+color:#0F172A;
+
+}
+
+.timeline-content p{
+
+color:#64748B;
+
+line-height:1.8;
+
+}
+
+
+.timeline-item{
+
+animation:fadeUp .8s ease forwards;
+
+opacity:0;
+
+}
+
+.timeline-item:nth-child(2){
+
+animation-delay:.2s;
+
+}
+
+.timeline-item:nth-child(3){
+
+animation-delay:.4s;
+
+}
+
+.timeline-item:nth-child(4){
+
+animation-delay:.6s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* mobile reponive */
+@media(max-width:768px){
+
+.timeline::before{
+
+left:30px;
+
+}
+
+.timeline-item{
+
+gap:20px;
+
+}
+
+.timeline-icon{
+
+width:60px;
+
+height:60px;
+
+font-size:22px;
+
+}
+
+}
+
+
+/*==========================================================
+WHY CHOOSE ZADSAFE
+==========================================================*/
+
+.why-choose{
+
+padding:100px 0;
+
+background:#ffffff;
+
+}
+
+.choose-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+margin-top:60px;
+
+}
+
+.choose-card{
+
+background:#F8FAFC;
+
+padding:40px 30px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.choose-card:hover{
+
+transform:translateY(-10px);
+
+background:linear-gradient(135deg,#16A34A,#2563EB);
+
+color:white;
+
+}
+
+.choose-card i{
+
+font-size:48px;
+
+color:#16A34A;
+
+margin-bottom:25px;
+
+transition:.4s;
+
+}
+
+.choose-card:hover i{
+
+color:#FBBF24;
+
+transform:rotate(10deg) scale(1.15);
+
+}
+
+.choose-card h3{
+
+margin-bottom:18px;
+
+}
+
+.choose-card p{
+
+line-height:1.8;
+
+}
+
+
+/*==========================================================
+ABOUT CTA
+==========================================================*/
+
+.about-cta{
+
+padding:100px 20px;
+
+text-align:center;
+
+background:linear-gradient(135deg,#16A34A,#2563EB);
+
+color:white;
+
+}
+
+.about-cta h2{
+
+font-size:2.8rem;
+
+margin-bottom:20px;
+
+}
+
+.about-cta p{
+
+max-width:750px;
+
+margin:0 auto 40px;
+
+line-height:1.9;
+
+font-size:18px;
+
+}
+
+.cta-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+padding:16px 36px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.btn-primary{
+
+background:#FBBF24;
+
+color:#0F172A;
+
+}
+
+.btn-primary:hover{
+
+background:white;
+
+transform:translateY(-5px);
+
+}
+
+.btn-secondary{
+
+background:transparent;
+
+border:2px solid white;
+
+color:white;
+
+}
+
+.btn-secondary:hover{
+
+background:white;
+
+color:#16A34A;
+
+transform:translateY(-5px);
+
+}
+
