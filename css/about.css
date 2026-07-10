@@ -186,23 +186,9 @@ transform:scale(1.03);
 
 }
 
-.about-content span{
+/*removed something here(the about-content span just incase but it is in style.css as reusable */
 
-display:inline-block;
 
-background:#DCFCE7;
-
-padding:8px 20px;
-
-border-radius:30px;
-
-color:#16A34A;
-
-font-weight:600;
-
-margin-bottom:20px;
-
-}
 
 .about-content h2{
 
@@ -941,66 +927,5 @@ font-size:18px;
 
 }
 
-.cta-buttons{
 
-display:flex;
-
-justify-content:center;
-
-gap:20px;
-
-flex-wrap:wrap;
-
-}
-
-.btn-primary,
-.btn-secondary{
-
-padding:16px 36px;
-
-border-radius:50px;
-
-text-decoration:none;
-
-font-weight:600;
-
-transition:.4s;
-
-}
-
-.btn-primary{
-
-background:#FBBF24;
-
-color:#0F172A;
-
-}
-
-.btn-primary:hover{
-
-background:white;
-
-transform:translateY(-5px);
-
-}
-
-.btn-secondary{
-
-background:transparent;
-
-border:2px solid white;
-
-color:white;
-
-}
-
-.btn-secondary:hover{
-
-background:white;
-
-color:#16A34A;
-
-transform:translateY(-5px);
-
-}
 

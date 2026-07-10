@@ -100,15 +100,214 @@ img{
    REUSABLE CONTAINER
 ===================================================== */
 
-.container{
+/* tyPOGRAPHY (Global) */
+h1,h2,h3{
 
-    width:90%;
+font-weight:700;
 
-    max-width:1280px;
-
-    margin:auto;
+color:#0F172A;
 
 }
+
+p{
+
+line-height:1.8;
+
+color:#64748B;
+
+}
+
+
+/* CONTAINER all*/
+.container{
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+
+/* Button all*/
+.btn-primary{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#16A34A;
+
+color:white;
+
+border-radius:50px;
+
+text-decoration:none;
+
+transition:.4s;
+
+font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+background:#2563EB;
+
+transform:translateY(-5px);
+
+}
+
+.btn-secondary{
+
+display:inline-block;
+
+padding:15px 35px;
+
+border:2px solid #16A34A;
+
+color:#16A34A;
+
+border-radius:50px;
+
+text-decoration:none;
+
+transition:.4s;
+
+}
+
+.btn-secondary:hover{
+
+background:#16A34A;
+
+color:white;
+
+}
+
+
+.cta-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+/*CARDS */
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.section-badge{
+
+display:inline-block;
+
+padding:8px 20px;
+
+background:#DCFCE7;
+
+color:#16A34A;
+
+border-radius:30px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+
+/*SECTION TITLES*/
+.section-title{
+
+text-align:center;
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:60px;
+
+}
+
+.section-title span{
+
+display:inline-block;
+
+padding:8px 20px;
+
+background:#DCFCE7;
+
+color:#16A34A;
+
+border-radius:30px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.section-title h2{
+
+font-size:2.7rem;
+
+margin-bottom:20px;
+
+}
+
+.section-title p{
+
+color:#64748B;
+
+line-height:1.8;
+
+}
+
+
+/*SHADOWS*/
+
+.shadow{
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.08);
+
+}
+
+
+
+/*ROUNDED IMAGES*/
+.rounded-img{
+
+border-radius:25px;
+
+overflow:hidden;
+
+}
+
 
 /* =====================================================
    HEADER
@@ -2313,3 +2512,5 @@ margin-top:40px;
 }
 
 }
+
+
